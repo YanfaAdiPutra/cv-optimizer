@@ -28,7 +28,7 @@ New facts about experience go into `background.md`. Rules about how to write go 
 - **`CLAUDE.md`** (this file): how to write.
 - **`.claude/commands/`**: the workflows. `/setup-background` fills in `background.md`, `/tailor-cv` builds one application, `/cover-letter` writes the letter, `/screen-cv` scores a finished CV the way an automated screener would.
 - `generate_cv.py` and `generate_cv_scan.py`: the two CV layouts, reading the same JSON.
-- `generate_cover_letter.py`, `generate_company_profile.py`: the other generators.
+- `generate_cover_letter.py`: the cover letter generator.
 - `build_tracker.py`: rebuilds `Job Applications.csv` from your application folders.
 
 ---
@@ -429,7 +429,6 @@ python generate_cover_letter.py --output "[Company]/[Date - Position]/Cover Lett
 
 python build_tracker.py
 
-python generate_company_profile.py --file profile-data.json --output "[Your Name] - Professional Profile.pdf"
 ```
 
 Requires `reportlab`. `pymupdf` is used to render previews and check page counts. Both are in `requirements.txt`.

@@ -336,8 +336,6 @@ def build_header(info: PersonalInfo, st: dict[str, ParagraphStyle]) -> list:
         links.append(f'<link href="https://{info.linkedin}">LinkedIn</link>')
     if info.github:
         links.append(f'<link href="https://{info.github}">GitHub</link>')
-    if info.stackoverflow:
-        links.append(f'<link href="https://{info.stackoverflow}">Stack Overflow</link>')
     if links:
         elements.append(Paragraph("&nbsp;|&nbsp; ".join(links), st["links"]))
 

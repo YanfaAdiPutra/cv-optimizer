@@ -37,7 +37,6 @@ if _substituted:
 C_NAME = black
 C_BLUE = HexColor("#1155CC")
 C_BODY = black
-C_RULE = HexColor("#BDC3C7")
 
 PAGE_W, PAGE_H = PAGE_SIZES["letter"]  # switch with --page-size
 MARGIN = 2.54 * cm  # 1 inch

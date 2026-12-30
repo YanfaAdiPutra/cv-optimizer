@@ -166,19 +166,6 @@ def test_cover_letter_rejects_prose_letterhead(tmp_path: Path) -> None:
     assert "letterhead" in result.stderr
 
 
-def test_profile_example_renders(tmp_path: Path) -> None:
-    out = tmp_path / "profile.pdf"
-    result = run(
-        "generate_company_profile.py",
-        "--file",
-        str(ROOT / "examples" / "profile-data.example.json"),
-        "--output",
-        str(out),
-    )
-    assert result.returncode == 0, result.stderr
-    assert out.stat().st_size > 0
-
-
 def test_tracker_reads_status(tmp_path: Path) -> None:
     position = tmp_path / "Acme" / "2026-03-04 - Engineer"
     position.mkdir(parents=True)

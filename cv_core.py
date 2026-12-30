@@ -32,7 +32,6 @@ class PersonalInfo:
     title: str = ""
     github: str = ""
     phone: str = ""
-    stackoverflow: str = ""
 
 
 @dataclass

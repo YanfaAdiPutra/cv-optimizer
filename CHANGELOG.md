@@ -2,6 +2,9 @@
 
 ## 0.2.0 (2026-12-30)
 
+- Removed the optional company profile generator and its example, the
+  undocumented `stackoverflow` contact field, and unused styles and constants.
+
 - Removed `_build/` and the zip packaging. Get the kit from the GitHub repo
   instead ("Code > Download ZIP" or `git clone`).
 

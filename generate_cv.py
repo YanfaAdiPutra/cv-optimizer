@@ -185,13 +185,6 @@ def _styles() -> dict[str, ParagraphStyle]:
             },
         ),
         "body": ParagraphStyle("body", **{**base, "fontSize": 10}),
-        "body_bold": ParagraphStyle(
-            "body_bold", **{**base, "fontName": FONT_CALIBRI_BOLD, "fontSize": 10}
-        ),
-        "tech_label": ParagraphStyle(
-            "tech_label",
-            **{**base, "fontName": FONT_CALIBRI_BOLD, "fontSize": 10},
-        ),
         "summary": ParagraphStyle(
             "summary",
             **{
@@ -201,10 +194,6 @@ def _styles() -> dict[str, ParagraphStyle]:
                 "spaceAfter": 6,
                 "leading": 14,
             },
-        ),
-        "edu_degree": ParagraphStyle(
-            "edu_degree",
-            **{**base, "fontName": FONT_CALIBRI_BOLD, "fontSize": 10},
         ),
         "edu_year": ParagraphStyle(
             "edu_year",

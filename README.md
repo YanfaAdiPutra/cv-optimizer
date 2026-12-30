@@ -30,7 +30,7 @@ If you read nothing else, read this. There are only three kinds of file in this 
 
 **3. Files you leave alone (unless you want to change how the PDFs look)**
 
-`generate_cv.py`, `generate_cv_scan.py`, `generate_cover_letter.py`, `generate_company_profile.py`, `cv_core.py`, `fonts.py`, `build_tracker.py`, `.claude/commands/`, `examples/`, `tests/`. `CUSTOMIZING.md` explains how to change them safely.
+`generate_cv.py`, `generate_cv_scan.py`, `generate_cover_letter.py`, `cv_core.py`, `fonts.py`, `build_tracker.py`, `.claude/commands/`, `examples/`, `tests/`. `CUSTOMIZING.md` explains how to change them safely.
 
 **Your first hour, in order:**
 
@@ -58,7 +58,6 @@ If you read nothing else, read this. There are only three kinds of file in this 
 | `generate_cv_scan.py`          | Same JSON, scan-first layout: skills at the top, figures bolded.           |
 | `build_tracker.py`             | Rebuilds `Job Applications.csv` from your application folders.             |
 | `generate_cover_letter.py`     | Renders a cover letter PDF from a text file.                               |
-| `generate_company_profile.py`  | Optional: a designed multi-page profile document.                          |
 | `cv_core.py`                   | Shared by both CV layouts: the data model, validation and text handling.   |
 | `examples/`                    | The shape of each input file.                                              |
 | `tests/`                       | Renders every generator and reads the text back. Run `pytest tests`.       |
@@ -209,9 +208,6 @@ python generate_cv_scan.py --output "Acme/2026-03-04 - Engineer/Your Name CV.pdf
 
 # Cover letter, from a text file shaped like examples/cover-letter.example.txt
 python generate_cover_letter.py --output "Acme/Cover Letter - Acme.pdf" --file "Acme/Cover Letter - Acme.txt"
-
-# Optional multi-page profile document, from examples/profile-data.example.json
-python generate_company_profile.py --file profile-data.json --output "Your Name - Professional Profile.pdf"
 
 # The application tracker
 python build_tracker.py

@@ -1,5 +1,6 @@
 # Build output
 __pycache__/
+.pytest_cache/
 *.pyc
 .venv/
 venv/
@@ -8,7 +9,6 @@ venv/
 # keep your filled-in background, CVs and letters out of it.
 *.pdf
 cv-data.json
-profile-data.json
 Job Applications.csv
 _skipped-postings.json
 */*/job-posting.txt
