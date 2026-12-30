@@ -1,0 +1,22 @@
+Your Name
+City, Country
+you@example.com
+linkedin.com/in/yourhandle
+
+Dear Acme Team,
+
+I am [First name], and I lead [what you lead] at [current employer], a [one-line description] where I am responsible for [scope]. I am writing about the [exact role title] role.
+
+[Why this role, in your own words. Not what appeals to you about the company's situation: what you can contribute to it. One paragraph.]
+
+[How you think about the work. This is the paragraph the CV cannot hold: your working principle, where it came from, and what it means for how you would approach this job. Keep it concrete. Do not restate anything already on the CV.]
+
+[Where you align, framed as your own qualities rather than as a reading of their posting. One short paragraph.]
+
+[Anything practical they need to know: location, visa, availability. State it and stop. No reassurance against doubts they have not raised.]
+
+[One or two lines to close.]
+
+Sincerely,
+
+Your Name

@@ -1,0 +1,58 @@
+{
+  "_comment": "Input for generate_cv.py and generate_cv_scan.py, both read the same file. One of these lives in every application folder as cv-data.json. Keep it after generating: when a fact turns out to be wrong, fixing it is a one-line edit and a re-run. Wrap a phrase in **double asterisks** to bold it.",
+  "personal": {
+    "name": "Your Name",
+    "title": "Your Current Job Title",
+    "location": "City, Country",
+    "email": "you@example.com",
+    "linkedin": "linkedin.com/in/yourhandle",
+    "github": "github.com/yourhandle",
+    "phone": "+00 000 000 000"
+  },
+  "summary": "One paragraph about your career, never about the job posting. The span, the arc from your first title to your current one, two or three builds you are known for, and what you are responsible for today. Four sentences at most. Swap which builds are named to suit the role; change nothing else.",
+  "experience": [
+    {
+      "role": "Your Current Role",
+      "company": "Current Employer",
+      "domain": "Short tag, e.g. Payroll software (scan layout only)",
+      "dates": "Mon Year–present",
+      "location": "City, Country",
+      "context": "One sentence on what this employer does and how big it is. Include it whenever a recruiter in another country would not recognise the name.",
+      "bullets": [
+        "**What you built or led**, at what scale, with the number that makes it real.",
+        "A second thing you own, and why it mattered. One idea per bullet.",
+        "Team size, scope, or responsibility if you lead people."
+      ]
+    },
+    {
+      "role": "A Previous Role",
+      "company": "Previous Employer",
+      "dates": "Mon Year–Mon Year",
+      "location": "City, Country",
+      "bullets": [
+        "The project this role is remembered for, with its result stated as a rate or a before-and-after pair.",
+        "A second project, ideally in a different area, to show range."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "degree": "B.Sc. Your Field",
+      "institution": "Your University, Country",
+      "years": "Year–Year"
+    }
+  ],
+  "skills": {
+    "Category One": [
+      "tool",
+      "tool",
+      "tool",
+      "tool"
+    ],
+    "Category Two": "tool, tool, tool",
+    "Languages": "language, language"
+  },
+  "certifications": [
+    "Certification Name (Year)"
+  ]
+}

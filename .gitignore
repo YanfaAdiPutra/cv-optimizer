@@ -1,0 +1,24 @@
+# Build output
+_build/cv-toolkit/
+_build/*.zip
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Your own applications and generated files. This repo is the kit only:
+# keep your filled-in background, CVs and letters out of it.
+*.pdf
+cv-data.json
+profile-data.json
+Job Applications.csv
+_skipped-postings.json
+*/*/job-posting.txt
+*/*/Cover Letter - *.txt
+*/*/Answers - *.txt
+
+# OS and editor clutter
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
