@@ -374,8 +374,8 @@ def _build_education(
     for cert in certs:
         elements.append(
             Paragraph(
-                f"● <b>{cert.split('(')[0].strip()}</b>"
-                f"{' (' + cert.split('(')[1] if '(' in cert else ''}",
+                f"● <b>{escape(cert.split('(')[0].strip())}</b>"
+                f"{escape(' (' + cert.split('(', 1)[1]) if '(' in cert else ''}",
                 st["bullet"],
             )
         )
@@ -389,20 +389,6 @@ def _build_skills(skills: dict[str, str], st: dict[str, ParagraphStyle]) -> list
     for label, content in skills.items():
         items = content if isinstance(content, str) else ", ".join(content)
         text = f"● <b>{escape(label)}:</b>  {escape(items)}"
-        elements.append(Paragraph(text, st["bullet"]))
-
-    return elements
-
-
-def _build_achievements(certs: list[str], st: dict[str, ParagraphStyle]) -> list:
-    elements: list = [*_section_heading("Projects & Achievements", st)]
-
-    for cert in certs:
-        if "(" in cert:
-            bold_part, rest = cert.split("(", 1)
-            text = f"● <b>{escape(bold_part.strip())}</b> ({escape(rest)}"
-        else:
-            text = f"● <b>{escape(cert)}</b>"
         elements.append(Paragraph(text, st["bullet"]))
 
     return elements
@@ -456,13 +442,10 @@ def build_cv(data: CVData, output_path: str) -> None:
         story.extend(_build_experience(data.experience, st))
 
     if data.education or data.certifications:
-        story.extend(_build_education(data.education, [], st))
+        story.extend(_build_education(data.education, data.certifications, st))
 
     if data.skills:
         story.extend(_build_skills(data.skills, st))
-
-    if data.certifications:
-        story.extend(_build_achievements(data.certifications, st))
 
     doc.build(story)
     logger.info("CV saved to: %s", output_path)

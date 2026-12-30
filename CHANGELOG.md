@@ -2,6 +2,9 @@
 
 ## 0.2.0 (2026-12-30)
 
+- The template layout lists certifications under "Education and Certifications"
+  instead of a separate section, and escapes their text.
+
 - Both CV layouts now share one data model, loader and escaping in `cv_core.py`.
 - Fixed: the template layout printed "R&D" as "R&D;" and broke on other special
   characters. The cover letter now escapes them too.
