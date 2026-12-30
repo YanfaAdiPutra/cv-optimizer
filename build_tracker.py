@@ -29,7 +29,7 @@ import os
 import re
 
 
-NOT_COMPANIES = {"__pycache__", "site", "examples", "_build"}
+NOT_COMPANIES = {"__pycache__", "site", "examples"}
 POSITION_RE = re.compile(r"^(\d{4}-\d{2}-\d{2}) - (.+)$")
 
 

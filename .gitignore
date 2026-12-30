@@ -1,6 +1,4 @@
 # Build output
-_build/cv-toolkit/
-_build/*.zip
 __pycache__/
 *.pyc
 .venv/

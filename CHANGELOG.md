@@ -2,6 +2,9 @@
 
 ## 0.2.0 (2026-12-30)
 
+- Removed `_build/` and the zip packaging. Get the kit from the GitHub repo
+  instead ("Code > Download ZIP" or `git clone`).
+
 - The template layout lists certifications under "Education and Certifications"
   instead of a separate section, and escapes their text.
 

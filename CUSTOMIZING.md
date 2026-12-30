@@ -77,11 +77,11 @@ Everything visual lives in `generate_cv.py`. It is one file, about 600 lines, no
 
 **Type sizes and spacing** live in `_styles()`, one entry per element: `name`, `title`, `section`, `role`, `company`, `dates`, `bullet`, `summary`, and so on. If bullets feel cramped, that is `leading` in the `bullet` style.
 
-**Section order and headings** are assembled in `build_cv()`. It calls, in order: `_build_header`, then Summary, then `_build_experience`, `_build_education`, `_build_skills`, `_build_achievements`. Reorder those calls to reorder the CV. Section titles are the string literals passed to `_section_heading()` inside each builder.
+**Section order and headings** are assembled in `build_cv()`. It calls, in order: `_build_header`, then Summary, then `_build_experience`, `_build_education`, `_build_skills`. Reorder those calls to reorder the CV. Section titles are the string literals passed to `_section_heading()` inside each builder.
 
-**A quirk worth knowing:** the `certifications` array renders under a heading called **"Projects & Achievements"** (in `_build_achievements`), while `_build_education` is called with an empty certifications list. If you want a heading that says "Certifications", change that one string. This is inherited behaviour, not a bug you need to work around.
+**Certifications** render inside the "Education and Certifications" section, in both layouts. To give them a section of their own, call a separate builder from `build_cv()` and pass `_build_education` an empty list.
 
-**Adding a field**, say a personal website, takes three edits: add it to the `PersonalInfo` dataclass, render it in `_build_header`, and put it in your JSON. `_parse_cv_data` passes `personal` straight into the dataclass, so an unknown key raises a `TypeError` with the key name in it, which is the error you want.
+**Adding a field**, say a personal website, takes three edits: add it to the `PersonalInfo` dataclass in `cv_core.py`, render it in `_build_header` (and in the scan layout's `build_header` if you use it), and put it in your JSON. Until the dataclass has it, the validator rejects the key with a message naming it, which is the error you want.
 
 ---
 
